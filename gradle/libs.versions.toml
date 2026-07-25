@@ -1,10 +1,10 @@
 [versions]
 # AGP 9.? no longer supports `android.enableResourceOptimizations=false`, so do not use AGP 9.? for now.
 # AGP 10.0 no longer supports `android.newDsl=false`, so do not use AGP 10.0 for now.
-agp = "9.2.1"
+agp = "9.3.1"
 appCenter = "5.0.6"
-kotlin = "2.4.0"
-ksp = "2.3.9"
+kotlin = "2.4.10"
+ksp = "2.3.10"
 lifecycle = "2.11.0"
 materialDialog = "3.3.0"
 sealedEnum = "0.7.0"
@@ -21,7 +21,7 @@ androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayo
 androidx-recyclerview = { module = "androidx.recyclerview:recyclerview", version = "1.4.0" }
 androidx-core-ktx = { module = "androidx.core:core-ktx", version = "1.19.0" }
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version = "1.7.1" }
-eclipse-jgit = { module = "org.eclipse.jgit:org.eclipse.jgit", version = "7.7.0.202606012155-r" }
+eclipse-jgit = { module = "org.eclipse.jgit:org.eclipse.jgit", version = "7.7.1.202607240634-r" }
 hiddenapibypass = { module = "org.lsposed.hiddenapibypass:hiddenapibypass", version = "6.1" }
 kotlin-gradle = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 kotlinpoet-ksp = { module = "com.squareup:kotlinpoet-ksp", version = "2.3.0" }
@@ -41,8 +41,8 @@ confetti = { module = "com.github.jinatonic.confetti:confetti", version = "1.1.2
 weatherView = { module = "com.github.MatteoBattilana:WeatherView", version = "3.0.0" }
 sealedEnum-runtime = { module = "com.github.livefront.sealed-enum:runtime", version.ref = "sealedEnum" }
 sealedEnum-ksp = { module = "com.github.livefront.sealed-enum:ksp", version.ref = "sealedEnum" }
-glide = { module = "com.github.bumptech.glide:glide", version = "5.0.7" }
-byte-buddy = { module = "net.bytebuddy:byte-buddy", version = "1.18.10" }
+glide = { module = "com.github.bumptech.glide:glide", version = "5.0.9" }
+byte-buddy = { module = "net.bytebuddy:byte-buddy", version = "1.18.11" }
 dalvik-dx = { module = "com.jakewharton.android.repackaged:dalvik-dx", version = "16.0.1" }
 #noinspection NewerVersionAvailable do not update com.google.flatbuffers:flatbuffers-java, need to keep it sync with DexKit
 flatbuffers-java = { module = "com.google.flatbuffers:flatbuffers-java", version = "23.5.26" }
@@ -59,6 +59,6 @@ changelog = { id = "org.jetbrains.changelog", version = "2.5.0" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-aboutlibraries = { id = "com.mikepenz.aboutlibraries.plugin.android", version = "15.0.2" }
+aboutlibraries = { id = "com.mikepenz.aboutlibraries.plugin.android", version = "15.0.4" }
 protobuf = { id = "com.google.protobuf", version = "0.10.0" }
 android-library = { id = "com.android.library", version.ref = "agp" }
